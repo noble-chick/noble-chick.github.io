@@ -35,7 +35,7 @@ export default function WorkPortfolio() {
             <Reveal key={entry.title} delay={index * 100} className="h-full">
               <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-zinc-800 bg-zinc-900/60 transition-all duration-300 hover:-translate-y-1 hover:border-emerald-500/40 hover:bg-zinc-900 hover:shadow-xl hover:shadow-emerald-950/40">
 
-                <div className="aspect-video overflow-hidden border-b border-zinc-800 bg-zinc-950">
+                <div className="aspect-[4/3] overflow-hidden border-b border-zinc-800 bg-zinc-950">
                   <img
                     src={entry.image.src}
                     alt={entry.image.alt}
