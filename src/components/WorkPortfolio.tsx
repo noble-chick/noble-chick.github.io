@@ -1,5 +1,4 @@
 
-import { FileCheck2 } from 'lucide-react';
 import Reveal from '@/components/Reveal';
 import SectionHeading from '@/components/SectionHeading';
 import { workPortfolioEntries } from '@/data/workPortfolio';
@@ -43,11 +42,6 @@ export default function WorkPortfolio() {
                     className="h-full w-full object-contain transition-transform duration-500 group-hover:scale-105"
                   />
                 </div>
-
-                <div className="flex flex-1 flex-col p-6">
-                  <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-emerald-500/10 text-emerald-400">
-                    <FileCheck2 size={20} aria-hidden="true" />
-                  </span>
 
                   <h3 className="mt-5 text-xl font-semibold tracking-tight text-zinc-50">
                     {entry.title}
