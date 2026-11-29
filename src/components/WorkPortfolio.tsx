@@ -43,7 +43,8 @@ export default function WorkPortfolio() {
                   />
                 </div>
 
-                  <h3 className="mt-5 text-xl font-semibold tracking-tight text-zinc-50">
+                <div className="flex flex-1 flex-col p-6">
+                  <h3 className="text-xl font-semibold tracking-tight text-zinc-50">
                     {entry.title}
                   </h3>
 
