@@ -16,13 +16,13 @@ export const workPortfolioEntries: WorkPortfolioEntry[] = [
       'Developed a better understanding of how actual expenditures are tracked against available budgets and how accurate financial information supports branch-level oversight.',
   },
   {
-    title: 'P-Card Report Distribution Automation (Python)',
-    whatIDid:
-      'Developed a Python automation for the monthly distribution of seven P-card reports downloaded from Oracle BI. Each report corresponds to a different cost centre. The script extracts the cost centre number and branch name to rename each report, identifies the appropriate recipient, attaches the report to an Outlook email, adds my manager in CC, and generates the email subject and body based on the reporting month.',
-    result:
-      'Automated the preparation of seven monthly report emails, reducing repetitive manual work and helping ensure each report is matched with the correct cost centre and recipient.',
-    whatILearned:
-      'Applied Python to improve an existing workplace process. This gave me practical experience using programming to automate repetitive tasks and improve consistency in financial reporting.',
+  title: 'P-Card Report Automation (Python)',
+  whatIDid:
+    'Built a Python script to process seven monthly P-card reports from Oracle BI. It renames each file using its cost centre and branch, matches it to the correct recipient, and prepares an Outlook email with the report attached, manager CC’d, and reporting details filled in.',
+  result:
+    'Reduced manual work and improved consistency in preparing monthly report emails.',
+  whatILearned:
+    'Applied Python to automate a repetitive workplace task and improve reporting efficiency.',
   },
   {
     title: 'Journal Processing and Financial Controls',
