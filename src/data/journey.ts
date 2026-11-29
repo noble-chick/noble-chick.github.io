@@ -15,9 +15,9 @@ export interface Artifact {
 export const artifacts: Artifact[] = [
   {
     title: 'Belonging Is Not a Gift',
-    tags: ['Zine', 'Communication Skills', 'Ethics and Equity'],
+    tags: ['Communication Skills', 'Ethics and Equity'],
     image: { src: assetUrl('assets/images/zine.png'), alt: 'Belonging Is Not a Gift zine' },
-    made: 'A handmade zine about being a daughter, an outsider, and a storyteller.',
+    made: 'Explores identity, cultural expectations and personal values through reflective writing.',
     learned:
       'Making it gave me a way to reflect on identity, cultural expectations, and learning to accept myself. It reminded me that creativity is another way to understand experience, and it connects to my values of freedom, privacy, and peace.',
     links: [
@@ -28,9 +28,9 @@ export const artifacts: Artifact[] = [
     ],
   },
   {
-    title: 'Why Me? Pitch',
-    tags: ['Presentation + video', 'Communication Skills', 'Professionalism'],
-    made: 'A pitch connecting my education, co-op, volunteering, technical projects, and creative interests.',
+    title: 'Why Me? Video',
+    tags: ['Communication Skills', 'Professionalism'],
+    made: 'Communicates my background, interests and career direction in a concise professional introduction.',
     learned:
       'Building it helped me see how my experiences fit together. It highlights initiative, attention to detail, adaptability, and communication while keeping me open to improvement.',
     links: [
@@ -42,17 +42,17 @@ export const artifacts: Artifact[] = [
     video: assetUrl('assets/videos/Recording of Tehreem_Why_Me_Pitch.mp4'),
   },
   {
-    title: 'About Me: Finding My Own Direction',
-    tags: ['Personal reflection', 'Values', 'Career direction'],
-    made: 'A personal reflection on my story, my values, and the kind of career I want to build.',
+    title: 'About Me Reflection',
+    tags: ['Communication Skills', 'Professionalism'],
+    made: 'Reflects on my experiences, personal development and direction as a computer security student.',
     learned:
       'Writing it helped me connect my education, volunteering, and co-op experiences into one picture of the direction I want to take.',
     links: [{ label: 'Read About Me', href: assetUrl('assets/documents/Tehreem_Asad_-_About_Me.pdf') }],
   },
   {
     title: 'SMART Goals',
-    tags: ['Development plan', 'Problem Analysis', 'Economics and Project Management'],
-    made: 'Goals for financial reporting, journal review, financial authority, initiative, and networking.',
+    tags: ['Problem Analysis', 'Economics and Project Management'],
+    made: 'Identifies professional development objectives and practical steps for building workplace knowledge and skills.',
     learned:
       'Writing them made my growth measurable. They connect careful analysis from Cyber Security with the evidence-based work I do in finance.',
     links: [{ label: 'Read my goals', href: assetUrl('assets/documents/SMART_Goals_Tehreem.pdf') }],
@@ -89,47 +89,57 @@ export interface Goal {
   title: string;
   description: string;
   target: string;
+  status: string;
 }
 
 export const goals: Goal[] = [
   {
     area: 'Cyber Security',
-    title: 'Build hands-on Linux and Bash skills',
-    description: 'Practise command-line security tasks in labs and personal projects.',
-    target: 'Ongoing',
+    title: 'Build Linux and Bash Skills',
+    description:
+      'Strengthen my practical understanding of Linux environments, command-line navigation, file permissions, scripting and system administration. Apply these skills through regular terminal practice and hands-on exercises.',
+    target: 'December 2026',
+    status: 'In Progress',
   },
   {
     area: 'Cyber Security',
-    title: 'Deepen web application security',
+    title: 'Develop Web Application Security Skills',
     description:
-      'Learn the OWASP Top 10 and apply secure coding practices to my Node.js and Express projects.',
-    target: 'Ongoing',
+      'Build a stronger understanding of common web application vulnerabilities, particularly the OWASP Top 10. Practise identifying security weaknesses and applying secure coding principles when developing applications with Node.js and Express.',
+    target: 'March 2027',
+    status: 'In Progress',
   },
   {
     area: 'Cyber Security',
-    title: 'Learn threat analysis and testing basics',
+    title: 'Learn Threat Analysis and Security Testing',
     description:
-      'Continue working with Metasploit, Shodan, and Maltego in legal, authorized lab environments.',
-    target: 'Ongoing',
+      'Develop foundational skills in threat analysis and security testing through legal lab environments. Continue exploring tools such as Kali Linux, Metasploit, Shodan and Maltego to understand reconnaissance, vulnerability identification and security assessment.',
+    target: 'May 2027',
+    status: 'Completed',
   },
   {
     area: 'Computer Science',
-    title: 'Strengthen programming fundamentals',
-    description: 'Build confidence in data structures and algorithms through projects in Java, Python, and C.',
-    target: 'Ongoing',
-  },
-  {
-    area: 'Cyber Security',
-    title: 'Complete cyber security projects',
-    description: 'Build hands-on projects that apply what I learn in coursework and labs.',
-    target: 'Ongoing',
-  },
-  {
-    area: 'Cyber Security',
-    title: 'Earn cyber security certifications',
+    title: 'Strengthen Programming Fundamentals',
     description:
-      'Complete the Google Cybersecurity Certificate with a top 1 result, and work toward CompTIA Security+, GRC Mastery, and TryHackMe certifications.',
-    target: 'Ongoing',
+      'Continue improving my programming skills in Java, Python and C, with a focus on data structures, algorithms, problem-solving and writing clear, reliable code.',
+    target: 'August 2027',
+    status: 'In Progress, I practice coding exercises daily.',
+  },
+  {
+    area: 'Cyber Security',
+    title: 'Complete More Cybersecurity Projects',
+    description:
+      'Build and document practical cybersecurity projects that demonstrate my understanding of application security, programming and security analysis. Publish completed projects on GitHub and include clear explanations of their purpose and implementation.',
+    target: 'June 2027',
+    status: 'In Progress',
+  },
+  {
+    area: 'Cyber Security',
+    title: 'Complete Cybersecurity Certifications and Training',
+    description:
+      'Complete the Google Cybersecurity Professional Certificate and pursue further learning in Governance, Risk and Compliance (GRC). Work toward CompTIA Security+ and continue developing practical skills through TryHackMe.',
+    target: 'December 2027',
+    status: 'Started studying for Google',
   },
 ];
 

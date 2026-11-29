@@ -30,7 +30,10 @@ export default function Projects() {
                 </div>
                 <div className="flex flex-1 flex-col p-6">
                 <div className="flex items-start justify-between gap-4">
-                  <h3 className="text-xl font-semibold tracking-tight text-zinc-50">{project.title}</h3>
+                  <div>
+                    <p className="text-xs font-semibold uppercase tracking-wider text-emerald-400">{project.role}</p>
+                    <h3 className="mt-2 text-xl font-semibold tracking-tight text-zinc-50">{project.title}</h3>
+                  </div>
                   <Github size={20} aria-hidden="true" className="mt-1 shrink-0 text-zinc-500 transition-colors group-hover:text-emerald-400" />
                 </div>
                 <p className="mt-3 flex-1 text-sm leading-relaxed text-zinc-400">{project.description}</p>
