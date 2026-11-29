@@ -7,13 +7,13 @@ export interface WorkPortfolioEntry {
 
 export const workPortfolioEntries: WorkPortfolioEntry[] = [
   {
-    title: 'Financial Actuals and Budget Monitoring',
-    whatIDid:
-      'Monitored financial actuals across four JPSSD branches by reviewing expenditures, commitments and remaining budgets. Used financial information to identify discrepancies and support ongoing budget monitoring.',
-    result:
-      'Maintained visibility into expenditures, commitments and remaining budgets across four branches, supporting ongoing financial monitoring.',
-    whatILearned:
-      'Developed a better understanding of how actual expenditures are tracked against available budgets and how accurate financial information supports branch-level oversight.',
+  title: 'Financial Actuals and Budget Monitoring',
+  whatIDid:
+    'Monitored expenditures, commitments and remaining budgets across four JPSSD branches. Reviewed financial information to identify discrepancies and support budget tracking.',
+  result:
+    'Supported ongoing budget monitoring across four branches by maintaining accurate financial records.',
+  whatILearned:
+    'Learned how financial actuals are tracked against budgets and used to support branch-level oversight.',
   },
   {
   title: 'P-Card Report Automation (Python)',
@@ -25,12 +25,12 @@ export const workPortfolioEntries: WorkPortfolioEntry[] = [
     'Applied Python to automate a repetitive workplace task and improve reporting efficiency.',
   },
   {
-    title: 'Journal Processing and Financial Controls',
-    whatIDid:
-      'Supported financial journal processing, including preparing journal entries, reviewing supporting information and coordinating approvals. Also maintained financial authority records and assisted with access requests across cost centres.',
-    result:
-      'Supported the processing and review of financial journals while helping maintain accurate financial authority and access records.',
-    whatILearned:
-      'Gained practical experience with financial controls, approval processes and the importance of accurate documentation when recording and managing public-sector expenditures.',
+  title: 'Journal Processing and Financial Controls',
+  whatIDid:
+    'Prepared financial journal entries, reviewed supporting documents and coordinated approvals. Maintained financial authority records and assisted with cost centre access requests.',
+  result:
+    'Supported accurate journal processing and the maintenance of financial authority records.',
+  whatILearned:
+    'Gained practical experience with journal procedures, approval processes and financial controls.',
   },
 ];
