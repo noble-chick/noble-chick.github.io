@@ -19,10 +19,10 @@ export default function WorkPortfolio() {
         <Reveal delay={80}>
           <div className="mt-12 rounded-2xl border border-zinc-800 bg-zinc-900/60 p-6 sm:p-8">
             <p className="text-sm font-medium text-zinc-500">September 2026 – Present</p>
-            <h3 className="mt-2 text-2xl font-semibold tracking-tight text-zinc-50">Ontario Public Service — Justice Technology Services</h3>
+            <h3 className="mt-2 text-2xl font-semibold tracking-tight text-zinc-50">Ontario Public Service — Justice and Public Safety Solutions Division (JPSSD)</h3>
             <p className="mt-2 text-base font-medium text-emerald-400">Business Finance Co-op</p>
             <p className="mt-5 max-w-4xl text-base leading-relaxed text-zinc-400">
-              During my co-op placement with Justice Technology Services, I support financial operations across multiple branches. My work involves reviewing financial information, preparing reports, monitoring budgets and assisting with financial processes. This experience has helped me understand how financial information supports planning, accountability and operational decisions within the public sector.
+              During my co-op placement with Justice and Public Safety Solutions Division (JPSSD), I support financial operations across multiple branches. My work involves reviewing financial information, preparing reports, monitoring budgets and assisting with financial processes. I have also looked for ways to improve routine tasks through automation. This experience has helped me understand how financial information supports planning, accountability and operational decisions within the public sector.
             </p>
           </div>
         </Reveal>
@@ -39,6 +39,10 @@ export default function WorkPortfolio() {
                   <div>
                     <p className="font-semibold text-zinc-200">What I did</p>
                     <p className="mt-1">{entry.whatIDid}</p>
+                  </div>
+                  <div>
+                    <p className="font-semibold text-zinc-200">Result</p>
+                    <p className="mt-1">{entry.result}</p>
                   </div>
                   <div>
                     <p className="font-semibold text-zinc-200">What I learned</p>
