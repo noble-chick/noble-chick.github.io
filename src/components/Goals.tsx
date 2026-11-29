@@ -22,9 +22,14 @@ export default function Goals() {
                 <p className="text-xs font-semibold uppercase tracking-wider text-emerald-400">{goal.area}</p>
                 <h3 className="mt-3 text-lg font-semibold tracking-tight text-zinc-50">{goal.title}</h3>
                 <p className="mt-2 flex-1 text-sm leading-relaxed text-zinc-400">{goal.description}</p>
-                <p className="mt-5 text-xs font-medium text-zinc-500">
-                  Target: <span className="text-zinc-300">{goal.target}</span>
-                </p>
+                <div className="mt-5 space-y-2 border-t border-zinc-800 pt-4 text-xs font-medium text-zinc-500">
+                  <p>
+                    Target: <span className="text-zinc-300">{goal.target}</span>
+                  </p>
+                  <p>
+                    Status: <span className="text-emerald-400">{goal.status}</span>
+                  </p>
+                </div>
               </article>
             </Reveal>
           ))}

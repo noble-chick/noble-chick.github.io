@@ -2,13 +2,13 @@ import { useState } from 'react';
 import { Menu, X } from 'lucide-react';
 import { useActiveSection } from '@/hooks/useActiveSection';
 import { profile } from '@/data/portfolio';
-import { assetUrl } from '@/utils/assetUrl';
 
 const links = [
   { id: 'about', label: 'About' },
   { id: 'education', label: 'Education' },
-  { id: 'projects', label: 'Projects' },
   { id: 'experience', label: 'Experience' },
+  { id: 'work-portfolio', label: 'Work Portfolio' },
+  { id: 'projects', label: 'Projects' },
   { id: 'skills', label: 'Skills' },
   { id: 'artifacts', label: 'Artifacts' },
   { id: 'photography', label: 'Interests' },

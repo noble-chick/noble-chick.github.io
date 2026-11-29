@@ -16,6 +16,7 @@ export const profile = {
 
 export interface Project {
   title: string;
+  role: string;
   description: string;
   technologies: string[];
   github: string;
@@ -25,8 +26,9 @@ export interface Project {
 export const projects: Project[] = [
   {
     title: 'Weather Vault',
+    role: 'Group Project',
     description:
-      'A web application that integrates the OpenWeather API and a JSON-based location vault, which stores locations to reduce repeated lookups.',
+      'Developed a weather application that integrates the OpenWeather API with a JSON-based location vault. The application allows users to retrieve weather information and manage saved locations through a web interface.',
     technologies: ['HTML', 'CSS', 'JavaScript', 'TypeScript', 'Node.js', 'Express', 'OpenWeather API', 'JSON'],
     github: 'https://github.com/noble-chick/wordvault',
     image: {
@@ -36,9 +38,10 @@ export const projects: Project[] = [
   },
   {
     title: 'Student Database System',
+    role: 'Individual Project',
     description:
-      'A student database project that demonstrates programming, data management, and database-related skills.',
-    technologies: ['Database design', 'Data management', 'Programming'],
+      'Designed and implemented a student database system to organize and manage student information. The project involved applying programming and data management concepts to structure, store and retrieve records.',
+    technologies: ['SQL', 'PostgreSQL 15', 'Schema design', 'Joins and aggregation'],
     github: 'https://github.com/noble-chick/Student-Database',
     image: {
       src: 'https://images.pexels.com/photos/5380664/pexels-photo-5380664.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
@@ -47,8 +50,9 @@ export const projects: Project[] = [
   },
   {
     title: 'Password Strength Analyzer',
+    role: 'Individual Project',
     description:
-      'A password-analysis tool informed by NIST SP 800-63B password guidance. It is an independent project and is not NIST-certified or officially compliant.',
+      'Built a password analysis tool informed by NIST SP 800-63B password guidance. The project explores password security by evaluating password characteristics and providing feedback to help users understand password strength.',
     technologies: ['Password analysis', 'NIST SP 800-63B'],
     github: 'https://github.com/noble-chick/Password-Checker',
     image: {
@@ -73,7 +77,7 @@ export const experiences: Experience[] = [
     unit: 'Ministry of Public and Business Service Delivery and Procurement, Justice Technology Services (JTS)',
     period: 'September 2026 – Present',
     description:
-      'Support financial processes and reporting in a technology-focused public-sector organization.',
+      'Monitor financial actuals across four JPSSD branches, tracking expenditures, commitments and remaining budgets. Prepare and analyze salary, operating, procurement and corporate expenditure reports using Enterprise Business Intelligence (BI). Support monthly, quarterly and annual financial reporting, budget forecasting, journal processing, financial authority records and access requests across cost centres.',
   },
   {
     role: 'Student Engagement Volunteer',
@@ -92,10 +96,10 @@ export const experiences: Experience[] = [
   {
     role: 'Administrative, Database, and Data Security Assistant',
     organization: 'ICNA Relief Canada',
-    period: '2024 – 2025',
+    period: 'September 2024 – January 2025',
     description:
-      'Worked with sensitive client records, including a spreadsheet-to-database migration, appointment information, eligibility records, and administrative documentation, with an emphasis on confidentiality and careful data handling.',
-  },
+      'Migrated over 100 client records from Excel spreadsheets into a database, improving the organization and accessibility of records. Maintained confidential client information, appointment records and eligibility documentation while supporting administrative processes.',
+  }
 ];
 
 export interface SkillGroup {
