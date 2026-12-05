@@ -49,13 +49,6 @@ export default function Projects() {
                   ))}
                 </ul>
 
-                {project.reflection && (
-                  <div className="mt-5 border-t border-zinc-800 pt-5 text-sm leading-relaxed text-zinc-400">
-                    <p className="font-semibold text-zinc-200">Reflection and Critique</p>
-                    <p className="mt-1">{project.reflection}</p>
-                  </div>
-                )}
-
                 <a
                   href={project.github}
                   target="_blank"

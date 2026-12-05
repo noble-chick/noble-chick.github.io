@@ -20,7 +20,6 @@ export interface Project {
   description: string;
   technologies: string[];
   github: string;
-  reflection?: string;
   image: { src: string; alt: string };
 }
 
@@ -44,8 +43,6 @@ export const projects: Project[] = [
       'Designed and implemented a student database system to organize and manage student information. The project involved applying programming and data management concepts to structure, store and retrieve records.',
     technologies: ['SQL', 'PostgreSQL 15', 'Schema design', 'Joins and aggregation'],
     github: 'https://github.com/noble-chick/Student-Database',
-    reflection:
-      'This project helped me understand how databases organize and retrieve information. I would improve it by adding stronger input validation and testing more edge cases to make the system more reliable.',
     image: {
       src: 'https://images.pexels.com/photos/5380664/pexels-photo-5380664.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
       alt: 'Computer monitor displaying data and code',
