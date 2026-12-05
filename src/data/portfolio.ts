@@ -80,6 +80,13 @@ export const experiences: Experience[] = [
       'Monitor financial actuals across four JPSSD branches, tracking expenditures, commitments and remaining budgets. Prepare and analyze salary, operating, procurement and corporate expenditure reports using Enterprise Business Intelligence (BI). Support monthly, quarterly and annual financial reporting, budget forecasting, journal processing, financial authority records and access requests across cost centres.',
   },
   {
+    role: 'Hospital Volunteer – Women and Children Department',
+    organization: 'Trillium Health Partners – Credit Valley Hospital',
+    period: 'November 2026 – Present',
+    description:
+      'Assist patients and visitors with wayfinding throughout the hospital, including escorting patients with mobility needs in wheelchairs. Follow visitor identification procedures and protect patient confidentiality by ensuring private patient information, including specific patient locations, is not disclosed.',
+  },
+  {
     role: 'Student Engagement Volunteer',
     organization: 'York Federation of Students, RedPack',
     period: 'September 2025 – Present',

@@ -16,7 +16,7 @@ export default function Experience() {
               <span
                 aria-hidden="true"
                 className={`absolute -left-[37px] top-1.5 h-3 w-3 rounded-full ring-4 ring-zinc-950 ${
-                  index === 0 ? 'bg-emerald-400' : 'bg-zinc-600'
+                  index < 2 ? 'bg-emerald-400' : 'bg-zinc-600'
                 }`}
               />
               <Reveal delay={index * 80}>
