@@ -14,7 +14,8 @@
 ## Visual design & UX direction
 
 - Stack: Vite + React, Tailwind CSS, Lucide React icons; `@/` alias → `src/`.
-- Dark tech aesthetic — preserve existing design, layout, typography, colours, animations, navigation, responsive behaviour.
+- Dark tech aesthetic with emerald theme accent — preserve existing design, layout, typography, colours, animations, navigation, responsive behaviour.
+- Custom text-selection styling uses the theme colour (emerald) with dark text for contrast/visibility, replacing default blue highlight.
 - Architecture: section components in `src/components/` paired with data files in `src/data/` (e.g., `WorkPortfolio.tsx` + `workPortfolio.ts`, `Projects.tsx` + `portfolio.ts`, `Artifacts.tsx` + `journey.ts`). Data-driven cards support optional fields for new subsections.
 - Prefer extending existing shared section patterns and card components over new components or duplicate sections.
 
@@ -23,8 +24,9 @@
 - User policy for edits: additive-only, in-place changes; never redesign, remove/shorten content, invent experiences, change icons/styling, or add unrelated packages.
 - Established pattern: new reflective subsections ("What I Would Improve", "Reflection and Critique", "How It Connects to My Goals", "Emotional Intelligence Reflection") appended after existing "What I Learned"/reflection content within the same section, reusing existing heading/spacing/border/animation styles.
 - Homepage intro added under hero; About additions appended to existing two-column sections; Emotional Intelligence Reflection added to Goals page (not a separate page).
+- About page now has two intro paragraphs above the two-card layout; on the right card, vision statement separated under new "My Vision as an Engineer" heading (styled like "What I Do"), placed below unchanged Career Goals heading/paragraph within the same card; vision appears only once.
 - Education facts on record: BSc (Honours) Cyber Security, Lassonde School of Engineering, York University, expected June 2028; Tendenda Via Scholar.
-- Modified files for the content-update pass: `Hero.tsx`, `About.tsx`, `WorkPortfolio.tsx`, `workPortfolio.ts`, `Projects.tsx`, `portfolio.ts`, `Artifacts.tsx`, `journey.ts`, `Goals.tsx`; typecheck/lint/build verified passing.
+- Typecheck/lint/build verified passing after the About + selection-colour update.
 
 ## Open questions & assumptions
 

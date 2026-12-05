@@ -28,6 +28,15 @@ export default function About() {
           />
         </Reveal>
 
+        <div className="mt-6 max-w-3xl space-y-4 text-base leading-relaxed text-zinc-400">
+          <p>
+            Cyber Security student at Lassonde School of Engineering, York University, with an interest in secure software development, data protection, and understanding how systems work.
+          </p>
+          <p>
+            This portfolio brings together my academic work, technical projects, co-op experience, and personal reflections. It documents what I have learned, the skills I am developing, and the direction I hope to take in cybersecurity.
+          </p>
+        </div>
+
         <div className="mt-12 grid gap-6 lg:grid-cols-2">
           {aboutCards.map(({ icon: Icon, title, text }, index) => (
             <Reveal key={title} delay={index * 80} className="h-full">
@@ -46,9 +55,12 @@ export default function About() {
                   </div>
                 )}
                 {title === 'Career goals' && (
-                  <p className="mt-4 text-base leading-relaxed text-zinc-400">
-                    My vision as an engineer is to help build technology people can trust. I believe technology should protect people's privacy, respect their dignity, and support their freedom.
-                  </p>
+                  <div className="mt-6 border-t border-zinc-800 pt-6">
+                    <h4 className="text-base font-semibold text-zinc-100">My Vision as an Engineer</h4>
+                    <p className="mt-2 text-base leading-relaxed text-zinc-400">
+                      My vision as an engineer is to help build technology people can trust. I believe technology should protect people's privacy, respect their dignity, and support their freedom. I want to create and contribute to systems that are not only functional and secure but also consider the people who depend on them.
+                    </p>
+                  </div>
                 )}
               </article>
             </Reveal>
