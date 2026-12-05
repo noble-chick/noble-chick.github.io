@@ -31,7 +31,7 @@ export default function Photography() {
             id="photography"
             eyebrow="Interests"
             title="Beyond the screen"
-            description="A few things I enjoy outside of school and work."
+            description="A few things I enjoy outside of school and work. I like reading, travelling, trying different foods, and capturing little moments."
           />
         </Reveal>
 
