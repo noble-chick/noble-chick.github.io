@@ -82,10 +82,7 @@ export const photoAlbum: { src: string; alt: string }[] = [
   { src: assetUrl('assets/images/photography11.jpg'), alt: 'Person standing on a manhole cover framed by a painted crab on the pavement' },
 ];
 
-export const aboutParagraphs = [
-  'I am a Cyber Security student at York University’s Lassonde School of Engineering. I enjoy understanding how systems work, investigating problems, and finding solutions.',
-  'Outside school and work, I enjoy reading, travelling, trying different foods, and capturing little moments.',
-];
+export const aboutParagraphs = ['Outside school and work, I enjoy reading, travelling, trying different foods, and capturing little moments.',];
 
 export type GoalArea = 'Cyber Security' | 'Computer Science';
 
