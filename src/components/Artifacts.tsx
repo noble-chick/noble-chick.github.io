@@ -66,6 +66,10 @@ export default function Artifacts() {
                     <p className="font-semibold text-zinc-200">What I learned</p>
                     <p className="mt-1">{artifact.learned}</p>
                   </div>
+                  <div>
+                    <p className="font-semibold text-zinc-200">How It Connects to My Goals</p>
+                    <p className="mt-1">{artifact.goalConnection}</p>
+                  </div>
                 </div>
 
                 <div className="mt-auto flex flex-wrap gap-x-6 gap-y-3 pt-6">

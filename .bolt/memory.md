@@ -2,35 +2,33 @@
 
 ## Product intent & audience
 
-- Personal portfolio site for a co-op student pursuing cyber security, governance, risk/compliance, and secure software development roles.
-- Audience: recruiters and hiring managers for co-op and early-career technical roles.
-- Communicates finance + privacy + technical background and career direction.
+- Personal ePortfolio (course-style) for a Cyber Security student at York University targeting co-op/early-career roles; audience includes potential employers, co-op coordinators, and general viewers tracking the student's development.
+- Site showcases: homepage intro, About (Who I Am / What I Do), Education, Work Portfolio (e.g., P-Card Report Automation), Projects (e.g., Student Database System), Artifacts & Reflections (4 artifacts: "Belonging Is Not a Gift", "Why Me?" video, About Me Reflection, SMART Goals), and Goals pages.
+- Content includes reflective writing (reflections, critiques, values statements) — user supplies exact wording for additions; assistant must insert verbatim.
 
 ## Brand personality & voice
 
-- Professional, grounded, authentic; emphasizes accuracy, privacy, and evidence-based work.
-- Curious and hands-on tone — enjoys investigating systems, building apps, creative hobbies (zines, photography, reading).
+- Professional, grounded, reflective; emphasizes privacy, trust, dignity, freedom, GRC, and responsible system-building.
+- First-person reflective tone throughout (e.g., "What I Learned", "Reflection and Critique" subsections).
 
 ## Visual design & UX direction
 
-- Stack: Vite + React, Tailwind CSS, Lucide React icons; `@/` path alias maps to `src/`.
-- Aesthetic goal: beautiful, production-worthy, not cookie-cutter.
-- Existing page structure: hero/main area followed by content sections; top navigation with anchor links to sections.
-- Reusable section patterns already present in codebase — prefer extending them over inventing new layouts.
-- New sections added directly below hero: two-column About (identity + career goals), then Education card.
+- Stack: Vite + React, Tailwind CSS, Lucide React icons; `@/` alias → `src/`.
+- Dark tech aesthetic — preserve existing design, layout, typography, colours, animations, navigation, responsive behaviour.
+- Architecture: section components in `src/components/` paired with data files in `src/data/` (e.g., `WorkPortfolio.tsx` + `workPortfolio.ts`, `Projects.tsx` + `portfolio.ts`, `Artifacts.tsx` + `journey.ts`). Data-driven cards support optional fields for new subsections.
+- Prefer extending existing shared section patterns and card components over new components or duplicate sections.
 
 ## Decisions, constraints & rationale
 
-- About section placed immediately after hero to establish identity before skills/projects.
-- About uses two-column layout: "Who I am and what I do" + "Career goals" for scannability.
-- Education section includes: BSc (Honours) Cyber Security, Lassonde School of Engineering, York University, expected graduation June 2028, Tendenda Via Scholar recognition.
-- Navigation updated to include About and Education anchors.
-- No extra UI packages installed; Lucide React used for icons per template default.
-- Build verified successful after changes.
+- User policy for edits: additive-only, in-place changes; never redesign, remove/shorten content, invent experiences, change icons/styling, or add unrelated packages.
+- Established pattern: new reflective subsections ("What I Would Improve", "Reflection and Critique", "How It Connects to My Goals", "Emotional Intelligence Reflection") appended after existing "What I Learned"/reflection content within the same section, reusing existing heading/spacing/border/animation styles.
+- Homepage intro added under hero; About additions appended to existing two-column sections; Emotional Intelligence Reflection added to Goals page (not a separate page).
+- Education facts on record: BSc (Honours) Cyber Security, Lassonde School of Engineering, York University, expected June 2028; Tendenda Via Scholar.
+- Modified files for the content-update pass: `Hero.tsx`, `About.tsx`, `WorkPortfolio.tsx`, `workPortfolio.ts`, `Projects.tsx`, `portfolio.ts`, `Artifacts.tsx`, `journey.ts`, `Goals.tsx`; typecheck/lint/build verified passing.
 
 ## Open questions & assumptions
 
-- Exact spelling of "Tendenda Via Scholar" assumed from user's "tentenda via scholar" — needs confirmation.
-- Education details (program name, school, graduation date) inferred/assembled by assistant — user should verify accuracy.
-- User unsure about making cohesive structural changes; may need continued guidance on section ordering and content flow.
-- Further sections (experience, projects, skills, contact) not yet discussed — may follow.
+- Exact spelling "Tendenda Via Scholar" still needs confirmation (from user's "tentenda via scholar").
+- Education details inferred/assembled — user should verify.
+- Work experience references (OPS co-op, supervisor "Maggie", coworker departure) come from user-provided reflection text — treat as user-verified facts, do not alter.
+- Verify rendering of new subsections across sections on next pass; further content additions may follow in future turns.

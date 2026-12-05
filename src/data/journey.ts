@@ -7,6 +7,7 @@ export interface Artifact {
   tags: string[];
   made: string;
   learned: string;
+  goalConnection: string;
   links: { label: string; href: string }[];
   video?: string;
   image?: { src: string; alt: string };
@@ -20,6 +21,7 @@ export const artifacts: Artifact[] = [
     made: 'Explores identity, cultural expectations and personal values through reflective writing.',
     learned:
       'Making it gave me a way to reflect on identity, cultural expectations, and learning to accept myself. It reminded me that creativity is another way to understand experience, and it connects to my values of freedom, privacy, and peace.',
+    goalConnection: 'This connects to the values I want to bring into my professional life: privacy, freedom, and respect for others.',
     links: [
       {
         label: 'Open zine',
@@ -33,6 +35,7 @@ export const artifacts: Artifact[] = [
     made: 'Communicates my background, interests and career direction in a concise professional introduction.',
     learned:
       'Building it helped me see how my experiences fit together. It highlights initiative, attention to detail, adaptability, and communication while keeping me open to improvement.',
+    goalConnection: 'Communicating my background and interests is important as I prepare for future cybersecurity roles.',
     links: [
       {
         label: 'Watch the video',
@@ -47,6 +50,7 @@ export const artifacts: Artifact[] = [
     made: 'Reflects on my experiences, personal development and direction as a computer security student.',
     learned:
       'Writing it helped me connect my education, volunteering, and co-op experiences into one picture of the direction I want to take.',
+    goalConnection: 'This helped me recognize how my experiences have shaped my career direction and professional values.',
     links: [{ label: 'Read About Me', href: assetUrl('assets/documents/Tehreem_Asad_-_About_Me.pdf') }],
   },
   {
@@ -55,6 +59,7 @@ export const artifacts: Artifact[] = [
     made: 'Identifies professional development objectives and practical steps for building workplace knowledge and skills.',
     learned:
       'Writing them made my growth measurable. They connect careful analysis from Cyber Security with the evidence-based work I do in finance.',
+    goalConnection: 'These goals give me a practical path to develop the technical skills and knowledge I need for a career in cybersecurity and GRC.',
     links: [{ label: 'Read my goals', href: assetUrl('assets/documents/SMART_Goals_Tehreem.pdf') }],
   },
 ];

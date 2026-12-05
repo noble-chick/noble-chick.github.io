@@ -37,6 +37,19 @@ export default function About() {
                 </span>
                 <h3 className="mt-6 text-xl font-semibold tracking-tight text-zinc-50">{title}</h3>
                 <p className="mt-4 text-base leading-relaxed text-zinc-400">{text}</p>
+                {title === 'Who I am and what I do' && (
+                  <>
+                    <p className="mt-4 text-base leading-relaxed text-zinc-400">
+                      My vision as an engineer is to help build technology people can trust. I believe technology should protect people's privacy, respect their dignity, and support their freedom.
+                    </p>
+                    <div className="mt-6 border-t border-zinc-800 pt-6">
+                      <h4 className="text-base font-semibold text-zinc-100">What I do</h4>
+                      <p className="mt-2 text-base leading-relaxed text-zinc-400">
+                        I am interested in cybersecurity, GRC, and secure software development. Through my studies, projects, and co-op experience, I am learning how to build and support systems responsibly, considering not only how they work but also how they affect the people who depend on them.
+                      </p>
+                    </div>
+                  </>
+                )}
               </article>
             </Reveal>
           ))}

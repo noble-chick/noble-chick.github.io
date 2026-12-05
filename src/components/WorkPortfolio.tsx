@@ -61,6 +61,12 @@ export default function WorkPortfolio() {
                       <p className="font-semibold text-zinc-200">What I learned</p>
                       <p className="mt-1">{entry.whatILearned}</p>
                     </div>
+                    {entry.whatWouldImprove && (
+                      <div>
+                        <p className="font-semibold text-zinc-200">What I Would Improve</p>
+                        <p className="mt-1">{entry.whatWouldImprove}</p>
+                      </div>
+                    )}
                   </div>
                 </div>
               </article>

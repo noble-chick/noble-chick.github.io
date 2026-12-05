@@ -5,6 +5,7 @@ export interface WorkPortfolioEntry {
   whatIDid: string;
   result: string;
   whatILearned: string;
+  whatWouldImprove?: string;
   image: {
     src: string;
     alt: string;
@@ -37,6 +38,8 @@ export const workPortfolioEntries: WorkPortfolioEntry[] = [
       'Reduced manual work and improved consistency in preparing monthly report emails.',
     whatILearned:
       'Applied Python to automate a repetitive workplace task and improve reporting efficiency.',
+    whatWouldImprove:
+      "I would improve the script's error handling so it can better handle missing or incorrectly named reports. This would make the process more reliable.",
   },
   {
     title: 'Journal Processing and Financial Controls',
