@@ -27,16 +27,7 @@ export default function About() {
             description="The experiences and values shaping the kind of security professional I want to become."
           />
         </Reveal>
-
-        <div className="mt-6 max-w-3xl space-y-4 text-base leading-relaxed text-zinc-400">
-          <p>
-            Cyber Security student at Lassonde School of Engineering, York University, with an interest in secure software development, data protection, and understanding how systems work.
-          </p>
-          <p>
-            This portfolio brings together my academic work, technical projects, co-op experience, and personal reflections. It documents what I have learned, the skills I am developing, and the direction I hope to take in cybersecurity.
-          </p>
-        </div>
-
+        
         <div className="mt-12 grid gap-6 lg:grid-cols-2">
           {aboutCards.map(({ icon: Icon, title, text }, index) => (
             <Reveal key={title} delay={index * 80} className="h-full">
