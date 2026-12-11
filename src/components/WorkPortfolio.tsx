@@ -72,7 +72,7 @@ export default function WorkPortfolio() {
           <article className="mt-6 w-full rounded-2xl border border-zinc-800 bg-zinc-900/60 p-6 transition-colors duration-300 hover:border-zinc-700">
             <h3 className="text-xl font-semibold tracking-tight text-zinc-50">Emotional Intelligence Reflection</h3>
             <p className="mt-4 text-base leading-relaxed text-zinc-400">
-              During my OPS co-op, I was given additional responsibilities after a coworker left, while also receiving work from three different supervisors and managing my own tasks. I struggled to speak up because I did not want to complain. Eventually, I discussed the situation with Maggie during a one-on-one. That conversation helped me understand that I need to consider my own capacity and comfort instead of automatically taking on everything. I learned that communicating my limits is part of being responsible at work.
+              During my OPS co-op, I was given additional responsibilities after a coworker left, while also receiving work from three different supervisors and managing my own tasks. I struggled to speak up because I did not want to complain. Eventually, I discussed the situation with my manager during a one-on-one. That conversation helped me understand that I need to consider my own capacity and comfort instead of automatically taking on everything. I learned that communicating my limits is part of being responsible at work.
             </p>
           </article>
         </Reveal>

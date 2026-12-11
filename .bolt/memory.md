@@ -15,25 +15,26 @@
 
 - Stack: Vite + React, Tailwind CSS, Lucide React icons; `@/` alias → `src/`.
 - Dark tech aesthetic with emerald theme accent — preserve existing design, layout, typography, colours, animations, navigation, responsive behaviour.
-- Custom text-selection styling uses the theme colour (emerald) with dark text for contrast, replacing default blue highlight.
+- Custom text-selection styling uses the theme colour (emerald) with dark text for contrast.
 - Architecture: section components in `src/components/` paired with data files in `src/data/` (e.g., `WorkPortfolio.tsx` + `workPortfolio.ts`, `Projects.tsx` + `portfolio.ts`, `Artifacts.tsx` + `journey.ts`). Data-driven cards support optional fields.
 - Prefer extending existing shared section patterns and card components over new components or duplicate sections.
-- Reflection boxes should not carry excessive inner/outer horizontal margins; text uses full available width where appropriate (fixed an over-wide right margin on the Emotional Intelligence box).
+- Reflection boxes should use full available text width where appropriate (no excess inner/outer horizontal margins).
 
 ## Decisions, constraints & rationale
 
 - User policy for edits: additive-only, in-place changes; never redesign, remove/shorten content, invent experiences, change icons/styling, or add unrelated packages.
-- Reflective subsections are appended after existing "What I Learned"/reflection content within a section, reusing existing heading/spacing/border/animation styles.
+- Reflective subsections are appended after existing reflection content within a section, reusing existing heading/spacing/border/animation styles.
 - Emotional Intelligence Reflection was moved from the Goals page to directly below the three Work Portfolio cards (tightened spacing, full-width text); Goals page no longer hosts it.
-- About page has two intro paragraphs above the two-card layout; vision statement sits under "My Vision as an Engineer" heading in the right card below Career Goals, appearing only once.
+- About page: two intro paragraphs above the two-card layout; vision statement sits under "My Vision as an Engineer" heading in the right card below Career Goals, appearing only once.
 - Education facts on record: BSc (Honours) Cyber Security, Lassonde School of Engineering, York University, expected June 2028; Tendenda Via Scholar.
-- Fixed missing `aboutParagraphs` export that broke the Photography page (component imported it but the data export was absent).
-- Subpage/collapsible restructuring: user asked whether pages could become subpages and/or collapsible sections; answer given (both are feasible — subpages for cleaner nav, accordions to keep single-page compact). NOT implemented — awaiting user direction.
-- Typecheck/lint/build verified passing after the move + export fix.
+- Fixed missing `aboutParagraphs` export that broke the Photography page.
+- Work experience org structure updated: experience area now reads "Infrastructure Technology and Operations Division (ITOD)" before "Justice and Public Safety Solutions Division (JPSSD)". Supervisor name "Maggie" replaced throughout with "my manager" — do not use the former name anywhere; refer to the supervisor generically.
+- Subpage/collapsible restructuring discussed (both feasible) but NOT implemented — awaiting user direction.
+- Typecheck/lint/build verified passing after the latest changes.
 
 ## Open questions & assumptions
 
 - Exact spelling "Tendenda Via Scholar" still needs confirmation.
 - Education details inferred/assembled — user should verify.
-- Work experience references (OPS co-op, supervisor "Maggie", coworker departure) come from user-provided reflection text — treat as user-verified facts, do not alter.
+- Work experience references (OPS co-op, ITOD/JPSSD divisions, coworker departure) come from user-provided text — treat as user-verified facts, do not alter. Supervisor is now referenced only as "my manager" (name intentionally removed).
 - Pending decision: whether to restructure site into subpages and/or add collapsible sections — do not implement until user confirms scope.
