@@ -17,7 +17,7 @@ export default function WorkPortfolio() {
         </Reveal>
 
         <Reveal delay={80}>
-          <div className="mt-12 rounded-2xl border border-zinc-800 bg-zinc-900/60 p-6 sm:p-8">
+          <div className="mt-6 w-full rounded-2xl border border-zinc-800 bg-zinc-900/60 p-6">
             <p className="text-sm font-medium text-zinc-500">September 2026 – Present</p>
             <h3 className="mt-2 text-2xl font-semibold tracking-tight text-zinc-50">
               Ontario Public Service — Justice and Public Safety Solutions Division (JPSSD)
