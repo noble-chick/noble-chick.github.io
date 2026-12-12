@@ -23,7 +23,7 @@ export default function Experience() {
                 <p className="text-sm font-medium text-zinc-500">{exp.period}</p>
                 <h3 className="mt-1 text-xl font-semibold tracking-tight text-zinc-50">{exp.role}</h3>
                 <p className="mt-1 text-base font-medium text-emerald-400">{exp.organization}</p>
-                {exp.unit && <p className="mt-1 text-sm text-zinc-500">{exp.unit}</p>}
+                {exp.unit && (<p className="mt-1 whitespace-pre-line text-sm text-zinc-500">{exp.unit}</p>)}
                 <p className="mt-3 max-w-3xl text-base leading-relaxed text-zinc-400">{exp.description}</p>
               </Reveal>
             </li>
