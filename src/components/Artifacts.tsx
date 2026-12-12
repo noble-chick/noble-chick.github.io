@@ -13,6 +13,7 @@ export default function Artifacts() {
             eyebrow="Artifacts & Reflections"
             title="Evidence of growth."
             description="Creative and professional work that shows how I reflect on my experiences and keep improving."
+            nowrapDescription
           />
         </Reveal>
 

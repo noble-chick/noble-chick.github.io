@@ -29,6 +29,7 @@ export default function Skills() {
             eyebrow="Skills"
             title="Technical skills"
             description="Technologies I have studied and used in coursework and projects. I am still building depth in many of them."
+            nowrapDescription
           />
         </Reveal>
 
