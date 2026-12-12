@@ -99,11 +99,11 @@ export interface Goal {
 
 export const goals: Goal[] = [
   {
-    area: 'Cyber Security',
-    title: 'Build Linux and Bash Skills',
+    area: 'Computer Science and Cyber Security',
+    title: 'Strengthen Programming and Systems Skills',
     description:
-      'Strengthen my practical understanding of Linux environments, command-line navigation, file permissions, scripting and system administration. Apply these skills through regular terminal practice and hands-on exercises.',
-    target: 'December 2026',
+      'Strengthen my practical skills in Java, Python, C, Linux and Bash. Focus on data structures, algorithms, problem-solving, command-line navigation, file permissions and scripting. Apply these skills through regular coding practice, terminal exercises and hands-on projects.',
+    target: 'August 2027',
     status: 'In Progress',
   },
   {
@@ -119,24 +119,24 @@ export const goals: Goal[] = [
     title: 'Learn Threat Analysis and Security Testing',
     description:
       'Develop foundational skills in threat analysis and security testing through legal lab environments. Continue exploring tools such as Kali Linux, Metasploit, Shodan and Maltego to understand reconnaissance, vulnerability identification and security assessment.',
-    target: 'May 2027',
+    target: 'December 2026',
     status: 'Completed',
   },
   {
-    area: 'Computer Science',
-    title: 'Strengthen Programming Fundamentals',
+    area: 'Financial Reporting and Analysis',
+    title: 'Improve Financial Reporting and Analysis',
     description:
-      'Continue improving my programming skills in Java, Python and C, with a focus on data structures, algorithms, problem-solving and writing clear, reliable code.',
-    target: 'August 2027',
-    status: 'In Progress, I practice coding exercises daily.',
+      'Manage financial actuals for three JPSSD branches by analyzing large BI reports with Excel PivotTables, updating forecasting sheets, monitoring expenditures and maintaining detailed supporting backups. Develop an efficient and consistent process for accurate branch-level financial reporting.',
+    target: 'October, 2026',
+    status: 'Completed',
   },
   {
-    area: 'Cyber Security',
-    title: 'Complete More Cybersecurity Projects',
+    area: 'Automate P-Card Reporting',
+    title: 'Develop a Python Script for P-Card Report Automation',
     description:
-      'Build and document practical cybersecurity projects that demonstrate my understanding of application security, programming and security analysis. Publish completed projects on GitHub and include clear explanations of their purpose and implementation.',
-    target: 'June 2027',
-    status: 'In Progress',
+      'Develop a Python script to automate the monthly P-card reporting process by renaming reports based on cost centre and branch, identifying the correct recipients, and preparing Outlook emails with the appropriate attachments and reporting details.',
+    target: 'December 2026',
+    status: 'Completed',
   },
   {
     area: 'Cyber Security',
@@ -144,7 +144,7 @@ export const goals: Goal[] = [
     description:
       'Complete the Google Cybersecurity Professional Certificate and pursue further learning in Governance, Risk and Compliance (GRC). Work toward CompTIA Security+ and continue developing practical skills through TryHackMe.',
     target: 'December 2027',
-    status: 'Started studying for Google',
+    status: 'Started studying for Google Cybersecurity Certificate',
   },
 ];
 
