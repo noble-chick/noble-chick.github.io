@@ -32,7 +32,7 @@ export default function Education() {
                   <div className="flex items-center gap-3">
                     <Award size={20} className="shrink-0 text-emerald-400" aria-hidden="true" />
                     <div>
-                      <h4 className="font-semibold text-zinc-100">Tendenda Via Scholar</h4>
+                      <h4 className="font-semibold text-zinc-100">Tentanda Via Scholar</h4>
                       <p className="mt-1 text-sm text-zinc-400">Recipient of a York University scholarship recognizing academic achievement.</p>
                     </div>
                   </div>
