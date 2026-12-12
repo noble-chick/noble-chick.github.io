@@ -36,8 +36,10 @@ export default function Photography() {
 
         <Reveal>
           <div className="mt-12 max-w-2xl space-y-4 text-base leading-relaxed text-zinc-400">
-            {aboutParagraphs.map((paragraph) => (
-              <p key={paragraph}>{paragraph}</p>
+            {aboutParagraphs.map((paragraph, index) => (
+              <p key={paragraph} className={index === 1 ? 'whitespace-nowrap' : undefined}>
+                {paragraph}
+              </p>
             ))}
           </div>
         </Reveal>

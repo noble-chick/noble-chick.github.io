@@ -37,6 +37,7 @@ export default function Contact() {
             eyebrow="Contact"
             title="Let's connect"
             description="Open to conversations about co-op opportunities, cyber security, and software projects. The best way to reach me is by email."
+            nowrapDescription
           />
         </Reveal>
 

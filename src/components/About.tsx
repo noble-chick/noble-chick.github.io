@@ -25,6 +25,7 @@ export default function About() {
             eyebrow="About me"
             title="Curious about systems. Careful with information."
             description="The experiences and values shaping the kind of security professional I want to become."
+            nowrapTitle
           />
         </Reveal>
         

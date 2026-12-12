@@ -18,12 +18,12 @@ export default function WorkPortfolio() {
 
         <Reveal delay={80}>
           <div className="mt-6 w-full rounded-2xl border border-zinc-800 bg-zinc-900/60 p-6">
-            <p className="mt-4 max-w-4xl text-base leading-relaxed text-zinc-400">September 2026 – Present</p>
+            <p className="mt-4 text-base leading-relaxed text-zinc-400">September 2026 – Present</p>
             <h3 className="text-xl font-semibold tracking-tight text-zinc-50">
               Ontario Public Service — Justice and Public Safety Solutions Division (JPSSD)
             </h3>
             <p className="mt-2 text-base font-medium text-emerald-400">Business Finance Co-op</p>
-            <p className="mt-5 max-w-4xl text-base leading-relaxed text-zinc-400">
+            <p className="mt-5 text-base leading-relaxed text-zinc-400">
               During my co-op placement with Justice and Public Safety Solutions Division (JPSSD), I support financial operations across multiple branches. My work involves reviewing financial information, preparing reports, monitoring budgets and assisting with financial processes. I have also looked for ways to improve routine tasks through automation. This experience has helped me understand how financial information supports planning, accountability and operational decisions within the public sector.
             </p>
           </div>
@@ -78,7 +78,7 @@ export default function WorkPortfolio() {
         </Reveal>
 
         <Reveal delay={240}>
-          <p className="mt-6 max-w-4xl border-l-2 border-emerald-500/60 pl-5 text-base italic leading-relaxed text-zinc-400">
+          <p className="mt-6 border-l-2 border-emerald-500/60 pl-5 text-base italic leading-relaxed text-zinc-400">
             This placement has given me practical experience working with financial information and internal processes in a large public-sector organization. It has also helped me develop attention to detail, accountability and confidence in handling responsibilities independently.
           </p>
         </Reveal>

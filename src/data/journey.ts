@@ -86,7 +86,7 @@ export const photoAlbum: { src: string; alt: string }[] = [
   { src: assetUrl('assets/images/photography11.jpg'), alt: 'Person standing on a manhole cover framed by a painted crab on the pavement' },
 ];
 
-export type GoalArea = 'Cyber Security' | 'Computer Science';
+export type GoalArea = 'Cyber Security' | 'Computer Science' | 'Computer Science and Cyber Security' | 'Financial Reporting and Analysis' | 'Automate P-Card Reporting';
 
 export interface Goal {
   area: GoalArea;

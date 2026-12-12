@@ -13,6 +13,7 @@ export default function Education() {
             eyebrow="Education and training"
             title="Building a foundation in cyber security"
             description="My academic path combines technical learning with practical experience in data, systems, and responsible information handling."
+            nowrapDescription
           />
         </Reveal>
 
