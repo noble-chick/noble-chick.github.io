@@ -35,7 +35,7 @@ export default function Hero() {
             className="animate-fade-up mt-4 max-w-2xl text-base leading-relaxed text-zinc-500"
             style={{ animationDelay: '200ms' }}
           >
-            This portfolio is for potential employers, co-op coordinators, and anyone interested in my development as a Cyber Security student. It showcases my education, work experience, projects, skills, and reflections on what I have learned.
+            This portfolio showcases my education, work experience, projects, skills, and professional growth for employers, co-op coordinators, and others.
           </p>
 
           <div className="animate-fade-up mt-10 flex flex-col gap-3 sm:flex-row" style={{ animationDelay: '240ms' }}>
