@@ -119,7 +119,7 @@ export const goals: Goal[] = [
     description:
       'Develop foundational skills in threat analysis and security testing through legal lab environments. Continue exploring tools such as Kali Linux, Metasploit, Shodan and Maltego to understand reconnaissance, vulnerability identification and security assessment.',
     target: 'December 2026',
-    status: 'Completed',
+    status: 'Completed Ahead of Schedule',
   },
   {
     area: 'Financial Reporting and Analysis',
@@ -135,7 +135,7 @@ export const goals: Goal[] = [
     description:
       'Develop a Python script to automate the monthly P-card reporting process by renaming reports based on cost centre and branch, identifying the correct recipients, and preparing Outlook emails with the appropriate attachments and reporting details.',
     target: 'December 2026',
-    status: 'Completed',
+    status: 'Completed Ahead of Schedule',
   },
   {
     area: 'Cyber Security',
@@ -143,7 +143,7 @@ export const goals: Goal[] = [
     description:
       'Complete the Google Cybersecurity Professional Certificate and pursue further learning in Governance, Risk and Compliance (GRC). Work toward CompTIA Security+ and continue developing practical skills through TryHackMe.',
     target: 'December 2027',
-    status: 'Started studying for Google Cybersecurity Certificate',
+    status: 'In Progress - Started studying for Google Cybersecurity Certificate',
   },
 ];
 
