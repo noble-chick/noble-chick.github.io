@@ -77,7 +77,7 @@ export const experiences: Experience[] = [
     unit: 'Ministry of Public and Business Service Delivery and Procurement \nInfrastructure Technology and Operations Division (ITOD), Justice and Public Safety Solutions Division (JPSSD)',
     period: 'September 2026 – Present',
     description:
-      'Monitor financial actuals across four JPSSD branches, tracking expenditures, commitments and remaining budgets. Prepare and analyze salary, operating, procurement and corporate expenditure reports using Enterprise Business Intelligence (BI). Support monthly, quarterly and annual financial reporting, budget forecasting, journal processing, financial authority records and access requests across cost centres.',
+      'Monitor financial actuals across three JPSSD branches, tracking expenditures, commitments and remaining budgets. Prepare and analyze salary, operating, procurement and corporate expenditure reports using Enterprise Business Intelligence (BI). Support monthly, quarterly and annual financial reporting, budget forecasting, journal processing, financial authority records and access requests across cost centres.',
   },
   {
     role: 'Hospital Volunteer – Women and Children Department',
