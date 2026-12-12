@@ -24,7 +24,7 @@ export default function WorkPortfolio() {
             </h3>
             <p className="mt-2 text-base font-medium text-emerald-400">Business Finance Co-op</p>
             <p className="mt-5 text-base leading-relaxed text-zinc-400">
-              During my co-op placement with ITOD Financial Enterprise, I support financial operations for the Justice and Public Safety Solutions Division (JPSSD). My work involves financial reporting, budget monitoring, forecasting and journal processing. I have also developed a Python script to automate part of the monthly P-Card reporting process. This experience has helped me understand how financial information supports planning, accountability and decision-making within the public sector.
+              I support financial operations for the Justice and Public Safety Solutions Division (JPSSD). My work involves financial reporting, budget monitoring, forecasting, journal processing and assisting with the e-billing process. I have also developed a Python script to automate part of the monthly P-Card reporting process. This experience has helped me understand how financial information supports planning, accountability and decision-making within the public sector.
             </p>
           </div>
         </Reveal>
