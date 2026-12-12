@@ -74,7 +74,7 @@ export const experiences: Experience[] = [
   {
     role: 'Business Finance Co-op Student',
     organization: 'Ontario Public Service (OPS)',
-    unit: 'Ministry of Public and Business Service Delivery and Procurement, Infrastructure Technology and Operations Division (ITOD), Justice and Public Safety Solutions Division (JPSSD)',
+    unit: 'Ministry of Public and Business Service Delivery and Procurement \nInfrastructure Technology and Operations Division (ITOD), Justice and Public Safety Solutions Division (JPSSD)',
     period: 'September 2026 – Present',
     description:
       'Monitor financial actuals across four JPSSD branches, tracking expenditures, commitments and remaining budgets. Prepare and analyze salary, operating, procurement and corporate expenditure reports using Enterprise Business Intelligence (BI). Support monthly, quarterly and annual financial reporting, budget forecasting, journal processing, financial authority records and access requests across cost centres.',
