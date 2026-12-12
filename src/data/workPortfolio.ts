@@ -19,7 +19,7 @@ export const workPortfolioEntries: WorkPortfolioEntry[] = [
       alt: 'Illustrative financial dashboard for budget monitoring',
     },
     whatIDid:
-      'Monitored expenditures, commitments and remaining budgets across four JPSSD branches. Used Excel PivotTables to analyze financial reports for actuals reporting, identify discrepancies and support budget tracking.',
+      'Monitored expenditures, commitments and remaining budgets across three JPSSD branches. Used Excel PivotTables to analyze financial reports for actuals reporting, identify discrepancies and support budget tracking.',
     result:
       'Achieved 99% accuracy in financial reconciliation and reduced reconciliation processing time by 80%.',
     whatILearned:
