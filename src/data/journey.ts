@@ -3,7 +3,6 @@ import { assetUrl } from '@/utils/assetUrl';
 export const portraitPath = 'assets/images/1000055083.jpg';
 
 export const aboutParagraphs = [
-  'I am a Cyber Security student at York University’s Lassonde School of Engineering. I enjoy understanding how systems work, investigating problems, and finding solutions.',
   'Outside school and work, I enjoy reading, travelling, trying different foods, and capturing little moments.',
 ];
 
