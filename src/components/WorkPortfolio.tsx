@@ -18,8 +18,8 @@ export default function WorkPortfolio() {
 
         <Reveal delay={80}>
           <div className="mt-6 w-full rounded-2xl border border-zinc-800 bg-zinc-900/60 p-6">
-            <p className="text-sm font-medium text-zinc-500">September 2026 – Present</p>
-            <h3 className="mt-2 text-2xl font-semibold tracking-tight text-zinc-50">
+            <p className="mt-4 max-w-4xl text-base leading-relaxed text-zinc-400">September 2026 – Present</p>
+            <h3 className="text-xl font-semibold tracking-tight text-zinc-50">
               Ontario Public Service — Justice and Public Safety Solutions Division (JPSSD)
             </h3>
             <p className="mt-2 text-base font-medium text-emerald-400">Business Finance Co-op</p>
